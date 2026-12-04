@@ -8,3 +8,4 @@
 6. データの正本は `data/` の CSV。画面は、CSV を `python3 tools/build_data.py` でまとめた `data.js` を読む（ファイルを直接開いても動くように。DESIGN.md ADR-6）。CSV を直したら、同じコミットで `data.js` を作り直す。`data.js` は直接編集しない。CI（`.github/workflows/check-shared.yml`）が `python3 tools/build_data.py --check` で合っているかを確かめる。グラフの部品は `vendor/` に置いたものを使い、外のサイトから読み込まない。
 7. 町のページの巡回は `tools/watch.py` と `.github/workflows/watch.yml`（README「町のページの巡回」）。巡回は見つけるだけで、データと画面は変えない。資料を足したり使う版を替えたりしたら、`data/watch.tsv` の行と status を直す。
 8. `index.html` の共通の部品（`<!-- portal-shared:… -->` で囲んだ箇所）は手で変えない。変えるときは hino-portal の `shared/` の正本を先に変えてから写す（DESIGN.md ADR-1）。
+9. 資料・データを追加・更新する PR、ページを公開する PR、題や URL を変える PR では、`updates.tsv` の先頭に1行足す（date は空、text は「〜を追加しました。」の形）。画面の変更やデータの直しだけの PR では足さない。決まりは hino-portal の DESIGN.md 2.6。
