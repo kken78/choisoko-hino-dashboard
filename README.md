@@ -2,7 +2,7 @@
 
 滋賀県日野町の予約制の乗合交通「チョイソコひの」について、町が公開している利用状況レポート（PDF）の数値を CSV に転記し、グラフと表にしたページです（非公式の試作）。
 
-`index.html` と `data/` の CSV だけで動きます。作り直しの手順はありません。
+`index.html` と `data.js` で動きます。`data.js` は `data/` の CSV から `python3 tools/build_data.py` で作ります（下の「ローカルでの確認」。DESIGN.md ADR-6）。
 
 公開URL：`https://kken78.github.io/choisoko-hino-dashboard/`
 
@@ -57,7 +57,7 @@
 - [利用状況 令和7年3月末まで](https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR7.3.pdf)
 - [利用状況 令和8年3月末まで](https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR8.3.pdf)
 - [利用状況 令和8年6月末まで](https://web.archive.org/web/20260715074213/https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR8.6.pdf)（R8.9版の掲載に伴い町サイトから掲載終了のため、Internet Archive の保存版）
-- 利用状況 令和8年9月末まで（R8.10版の掲載に伴い町サイトから掲載終了。Internet Archive に保存版は無いため、リンクはありません。URL は `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR8.9.pdf` でした）
+- 利用状況 令和8年9月末まで（R8.10版の掲載に伴い町サイトから掲載終了。Internet Archive に保存版は無いため、リンクはありません。URL は `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR8.9.pdf` でした）。同じ PDF は [hino-town-docs](https://github.com/kken78/hino-town-docs) の台帳に資料 `tokei-r8-choisoko-09`（取得 2026-11-08、737,047 バイト、sha256 と原典の文字・OCR の下書きつき）としてある。このリポジトリは hino-town-docs を読んでいない
 - [利用状況 令和8年10月末まで](https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6854/riyoujyoukyouR8.10.pdf)
 
 ## ローカルでの確認
